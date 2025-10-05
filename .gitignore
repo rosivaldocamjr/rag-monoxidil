@@ -1,0 +1,29 @@
+# Ambiente virtual
+venv/
+
+# Arquivos de configuração locais
+.env
+
+# Banco vetorial (não precisa ir pro GitHub)
+db/
+
+# Arquivos temporários e cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs e saídas temporárias
+*.log
+*.tmp
+
+# Dados locais / pastas auxiliares
+*.sqlite3
+*.db
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
